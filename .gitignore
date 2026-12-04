@@ -1,0 +1,20 @@
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Temporary files and credentials
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
+
+# Local tooling and generated previews
+.openai/
+.impeccable/
+node_modules/
+tmp/
+*.tar.gz
