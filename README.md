@@ -1,35 +1,37 @@
-# A birthday surprise for Lina
+# Сюрприз до дня народження Ліни
 
-A colourful, mobile-first birthday website in English, with a gift reveal, confetti and an interactive painting canvas.
+Барвистий сайт українською мовою, створений насамперед для перегляду з телефона. Усередині - подарунок, святкове конфеті та інтерактивне полотно для малювання.
 
-## Publish on GitHub Pages
+## Публікація на GitHub Pages
 
-1. Create a GitHub repository and upload the contents of this folder. Keep `index.html` in the repository root, alongside `style.css`, `app.js`, `.nojekyll` and the `assets` folder.
-2. Open **Settings > Pages** in the repository.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select **main** and **/(root)**, then save.
-5. Once deployment finishes, GitHub shows the website URL in the Pages settings.
+1. Створи репозиторій GitHub і завантаж у нього вміст цієї папки. Файл `index.html` має бути в корені поряд зі `style.css`, `app.js`, `.nojekyll` і папкою `assets`.
+2. Відкрий налаштування репозиторію **Settings > Pages**.
+3. У розділі **Build and deployment** вибери **Deploy from a branch**.
+4. Укажи гілку **main** і папку **/(root)** та збережи налаштування.
+5. Після завершення публікації GitHub покаже адресу сайту в налаштуваннях Pages.
 
-No installation or build command is needed. All website assets are local, and relative paths support GitHub Pages project URLs.
+Установлення залежностей і збирання не потрібні. Усі ресурси збережено локально. Відносні шляхи підтримують розміщення сайту в підпапці репозиторію.
 
-Official instructions: [Configure a publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+[Офіційна інструкція GitHub](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
-## Preview locally
+## Локальний перегляд
 
-Open `index.html` in your browser. For clipboard support, use a local HTTP server or the published HTTPS website. If clipboard access is unavailable, the site selects the gift code for manual copying.
+Відкрий `index.html` у браузері. Для роботи буфера обміну використовуй локальний HTTP-сервер або опублікований сайт з HTTPS. Якщо автоматичне копіювання недоступне, сайт виділить подарунковий код для копіювання вручну.
 
-## Files
+## Файли
 
-- `index.html`: content, greeting, workshop details and certificate links.
-- `style.css`: responsive layout and visual design.
-- `app.js`: gift reveal, confetti, clipboard and painting controls.
-- `assets/`: images, fonts and the original gift certificate.
-- `.nojekyll`: serves the static website without Jekyll processing.
+- `index.html`: привітання, опис подарунка та посилання на сертифікат.
+- `style.css`: оформлення й адаптація до розміру екрана.
+- `app.js`: відкриття подарунка, конфеті, копіювання та малювання.
+- `assets/`: зображення, шрифти, логотип та оригінал подарункового сертифіката.
+- `.nojekyll`: публікація статичного сайту без обробки Jekyll.
 
-## Gift certificate and visibility
+## Сертифікат і доступ
 
-The website includes the real redeemable gift code in `index.html` and the original certificate at `assets/lina-gift-certificate.pdf`. Publishing these files makes them accessible to website visitors; a public repository also exposes its source. A collapsed certificate section does not protect the code. Remove the code and PDF before publication if you prefer to deliver the certificate privately.
+Сайт містить справжній подарунковий код у `index.html` та оригінал сертифіката у `assets/lina-gift-certificate.pdf`. Після публікації ці дані доступні відвідувачам. Відкритий репозиторій також показує вихідні файли. Згорнутий блок сертифіката не захищає код. Якщо хочеш передати сертифікат особисто, прибери код і PDF перед публікацією.
 
-## Credits
+Оригінальний PDF збережено без змін, мовою постачальника подарунка.
 
-The decorative painted-glass still life was generated for this website. The illustrative workshop photograph comes from the supplied gift certificate. Fraunces fonts are distributed under the SIL Open Font License: [Fraunces project](https://github.com/undercasetype/Fraunces).
+## Джерела
+
+Декоративне зображення розписаного скла згенеровано для цього сайту. Ілюстративне фото заняття взято з наданого сертифіката. Для українського тексту використано шрифт Lora за ліцензією SIL Open Font License, що міститься у `assets/OFL-Lora.txt`. Початкові файли шрифту Fraunces також збережено разом із ліцензією.
